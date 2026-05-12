@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Law Webinar — APO | Judiciary | CLAT PG | Law Officer</title>
+<meta name="description" content="Join a free live webinar by a retired Additional Director of Prosecution, UP. Expert guidance for APO, Judiciary, CLAT PG, and Law Officer aspirants.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* RESET */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0b0f1a;--navy2:#111827;--navy3:#1a2235;
+  --gold:#c9a84c;--gold2:#e8c97a;--gold3:#f5e4b0;
+  --cream:#faf6ee;--white:#ffffff;--muted:#8b9ab3;
+  --border:rgba(201,168,76,0.2);
+}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:'Outfit',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:0.4}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:rgba(11,15,26,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:padding .3s}
+nav.scrolled{padding:10px 40px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--gold2);letter-spacing:.5px}
+.nav-logo span{color:var(--white)}
+.nav-cta{background:var(--gold);color:var(--navy);border:none;font-family:'Outfit',sans-serif;font-size:13px;font-weight:600;padding:10px 22px;cursor:pointer;letter-spacing:.5px;transition:background .2s,transform .1s;border-radius:2px}
+.nav-cta:hover{background:var(--gold2);transform:translateY(-1px)}
+@media(max-width:600px){nav{padding:14px 20px}.nav-logo{font-size:16px}.nav-cta{font-size:12px;padding:8px 14px}}
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 40px 80px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(201,168,76,.07) 0%,transparent 70%),radial-gradient(ellipse 50% 80% at 10% 80%,rgba(201,168,76,.04) 0%,transparent 60%),linear-gradient(160deg,#0b0f1a 0%,#111827 60%,#0d1420 100%)}
+.hero-emblem{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:520px;height:520px;opacity:.04;animation:slowRotate 60s linear infinite}
+@keyframes slowRotate{from{transform:translateY(-50%) rotate(0deg)}to{transform:translateY(-50%) rotate(360deg)}}
+.hero-inner{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center;position:relative;z-index:1}
+@media(max-width:960px){.hero-inner{grid-template-columns:1fr;gap:40px}#hero{padding:100px 24px 60px}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:7px 16px;margin-bottom:24px;font-weight:500;animation:fadeUp .8s ease forwards;opacity:0}
+.hero-badge::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;animation:pulse 2s ease infinite}
+.hero-headline{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,68px);font-weight:700;line-height:1.1;margin-bottom:20px;animation:fadeUp .8s .15s ease forwards;opacity:0}
+.hero-headline em{font-style:italic;color:var(--gold2)}
+.hero-sub{font-size:16px;color:var(--muted);line-height:1.8;max-width:520px;margin-bottom:32px;animation:fadeUp .8s .3s ease forwards;opacity:0;font-weight:300}
+.exam-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px;animation:fadeUp .8s .45s ease forwards;opacity:0}
+.exam-tag{background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.3);color:var(--gold3);font-size:11.5px;padding:5px 14px;letter-spacing:.5px;border-radius:2px;font-weight:400}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;animation:fadeUp .8s .6s ease forwards;opacity:0}
+.btn-primary{background:var(--gold);color:var(--navy);border:none;font-family:'Outfit',sans-serif;font-size:14px;font-weight:600;padding:15px 32px;cursor:pointer;letter-spacing:.5px;transition:all .2s;border-radius:2px;text-decoration:none;display:inline-block}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.25)}
+.btn-ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.25);font-family:'Outfit',sans-serif;font-size:14px;font-weight:400;padding:15px 28px;cursor:pointer;transition:all .2s;border-radius:2px;text-decoration:none;display:inline-block}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+/* WEBINAR CARD */
+.webinar-card{background:rgba(255,255,255,.03);border:1px solid var(--border);padding:32px;position:relative;animation:fadeUp .8s .3s ease forwards;opacity:0;border-radius:4px}
+.webinar-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.wc-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:500}
+.wc-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;margin-bottom:6px;line-height:1.3}
+.wc-sub{font-size:13px;color:var(--muted);margin-bottom:24px}
+.wc-details{display:flex;flex-direction:column;gap:12px;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.wc-detail{display:flex;align-items:center;gap:12px;font-size:13.5px}
+.wc-icon{width:34px;height:34px;border-radius:50%;background:rgba(201,168,76,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wc-icon svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wc-detail-text strong{display:block;font-weight:500;font-size:13px}
+.wc-detail-text span{font-size:11.5px;color:var(--muted)}
+.wc-free-badge{background:rgba(46,125,82,.15);border:1px solid rgba(46,125,82,.4);color:#5bcf8a;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:5px 14px;text-align:center;margin-bottom:16px;border-radius:2px;font-weight:500}
+.wc-register-btn{width:100%;background:var(--gold);color:var(--navy);border:none;font-family:'Outfit',sans-serif;font-size:14px;font-weight:700;padding:15px;cursor:pointer;letter-spacing:.5px;transition:all .2s;border-radius:2px}
+.wc-register-btn:hover{background:var(--gold2)}
+.wc-spots{text-align:center;font-size:11.5px;color:var(--muted);margin-top:10px}
+.wc-spots span{color:#e07070;font-weight:500}
+/* STATS */
+.stats-bar{background:var(--navy3);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 40px;position:relative;z-index:1}
+.stats-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+@media(max-width:700px){.stats-inner{grid-template-columns:repeat(2,1fr)}.stats-bar{padding:24px}}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:700;color:var(--gold2);line-height:1;margin-bottom:4px}
+.stat-label{font-size:12px;color:var(--muted);letter-spacing:.5px}
+/* MENTOR */
+#mentor{padding:100px 40px;position:relative;z-index:1}
+.section-header{text-align:center;margin-bottom:60px}
+.section-eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.2}
+.section-title em{font-style:italic;color:var(--gold2)}
+.mentor-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:280px 1fr;gap:60px;align-items:start}
+@media(max-width:760px){.mentor-grid{grid-template-columns:1fr;gap:32px}#mentor{padding:60px 24px}}
+.mentor-photo-placeholder{width:100%;aspect-ratio:3/4;background:linear-gradient(160deg,var(--navy3) 0%,#0d1420 100%);border:1px solid var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;position:relative;overflow:hidden;border-radius:4px}
+.mentor-photo-placeholder::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(201,168,76,.02) 20px,rgba(201,168,76,.02) 40px)}
+.mentor-avatar-icon{width:80px;height:80px;border-radius:50%;background:rgba(201,168,76,.1);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;position:relative}
+.mentor-avatar-icon svg{width:40px;height:40px;fill:rgba(201,168,76,.4)}
+.mentor-photo-label{font-size:11px;color:var(--muted);text-align:center;padding:0 20px;position:relative}
+.mentor-badge-overlay{position:absolute;bottom:-1px;left:-1px;right:-1px;background:linear-gradient(0deg,rgba(201,168,76,.15) 0%,transparent 100%);border-top:1px solid var(--border);padding:16px;text-align:center;border-radius:0 0 4px 4px}
+.mentor-badge-overlay strong{display:block;font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold2)}
+.mentor-badge-overlay span{font-size:11px;color:var(--muted)}
+.mentor-name{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:700;margin-bottom:4px}
+.mentor-title{font-size:13px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;margin-bottom:24px;font-weight:500}
+.mentor-bio{font-size:15px;color:rgba(255,255,255,.75);line-height:1.85;margin-bottom:28px;font-weight:300}
+.credentials{display:flex;flex-direction:column;gap:10px}
+.credential{display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:rgba(255,255,255,.8)}
+.credential-dot{width:6px;height:6px;background:var(--gold);border-radius:50%;flex-shrink:0;margin-top:7px}
+/* CURRICULUM */
+#curriculum{padding:100px 40px;background:var(--navy2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;z-index:1}
+@media(max-width:600px){#curriculum{padding:60px 24px}}
+.curriculum-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+@media(max-width:760px){.curriculum-grid{grid-template-columns:1fr}}
+.curr-card{background:var(--navy);border:1px solid var(--border);padding:32px 28px;position:relative;transition:background .2s}
+.curr-card:hover{background:rgba(201,168,76,.04)}
+.curr-num{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:700;color:rgba(201,168,76,.12);line-height:1;margin-bottom:16px}
+.curr-title{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;margin-bottom:10px;color:var(--gold3)}
+.curr-desc{font-size:13px;color:var(--muted);line-height:1.7}
+/* AUDIENCE */
+#audience{padding:100px 40px;position:relative;z-index:1}
+@media(max-width:600px){#audience{padding:60px 24px}}
+.audience-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:600px){.audience-grid{grid-template-columns:1fr}}
+.audience-card{background:rgba(255,255,255,.02);border:1px solid var(--border);padding:28px;display:flex;gap:18px;align-items:flex-start;transition:background .2s;border-radius:4px}
+.audience-card:hover{background:rgba(201,168,76,.05)}
+.audience-icon{width:44px;height:44px;background:rgba(201,168,76,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.audience-icon svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.audience-text strong{display:block;font-size:15px;font-weight:500;margin-bottom:5px}
+.audience-text p{font-size:13px;color:var(--muted);line-height:1.6}
+/* EXAMS */
+#exams{padding:100px 40px;background:var(--navy2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;z-index:1}
+@media(max-width:600px){#exams{padding:60px 24px}}
+.exams-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:760px){.exams-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.exams-grid{grid-template-columns:1fr}}
+.exam-card{background:var(--navy);border:1px solid var(--border);padding:28px 22px;text-align:center;position:relative;overflow:hidden;transition:transform .2s,border-color .2s;border-radius:4px}
+.exam-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.exam-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.5)}
+.exam-card:hover::before{transform:scaleX(1)}
+.exam-card-tag{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--gold2);margin-bottom:8px}
+.exam-card-name{font-size:13px;font-weight:500;margin-bottom:8px}
+.exam-card-body{font-size:12px;color:var(--muted);line-height:1.6}
+/* FACULTY */
+#testimonials{padding:100px 40px;position:relative;z-index:1}
+@media(max-width:600px){#testimonials{padding:60px 24px}}
+.testi-grid{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.testi-card{background:rgba(255,255,255,.02);border:1px solid var(--border);padding:28px;border-radius:4px;display:flex;flex-direction:column;align-items:center;gap:10px;width:220px;text-align:center}
+.testi-card img{width:120px;height:120px;object-fit:cover;border-radius:50%;border:2px solid var(--border)}
+.testi-name{font-size:13px;font-weight:600}
+.testi-role{font-size:11px;color:var(--gold);margin-top:2px}
+/* REGISTER */
+#register{padding:100px 40px;background:var(--navy2);border-top:1px solid var(--border);position:relative;z-index:1}
+@media(max-width:600px){#register{padding:60px 20px}}
+.register-inner{max-width:780px;margin:0 auto}
+.register-header{text-align:center;margin-bottom:48px}
+.sub-count-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.08);border:1px solid var(--border);padding:8px 16px;border-radius:20px;font-size:12px;color:var(--gold2);margin-bottom:20px}
+/* GOOGLE FORM WRAPPER */
+.gform-wrap{position:relative;border:1px solid var(--border);border-radius:4px;overflow:hidden;background:rgba(255,255,255,.02)}
+.gform-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));z-index:2}
+.gform-wrap iframe{display:block;width:100%;border:none;height:1800px;background:transparent}
+.gform-loading{position:absolute;inset:3px 0 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(11,15,26,.96);z-index:1;transition:opacity .4s;pointer-events:none}
+.gform-loading.hidden{opacity:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.gform-loading-spinner{width:36px;height:36px;border:2px solid rgba(201,168,76,.2);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite}
+.gform-loading-text{font-size:13px;color:var(--muted);letter-spacing:.5px}
+.gform-fallback{text-align:center;padding:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted)}
+.gform-fallback a{color:var(--gold2);text-decoration:none;font-weight:500}
+.gform-fallback a:hover{text-decoration:underline}
+/* FAQ */
+#faq{padding:100px 40px;position:relative;z-index:1}
+@media(max-width:600px){#faq{padding:60px 24px}}
+.faq-list{max-width:700px;margin:0 auto;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;background:none;border:none;color:var(--white);font-family:'Outfit',sans-serif;font-size:15px;font-weight:400;text-align:left;padding:22px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:background .2s}
+.faq-q:hover{background:rgba(255,255,255,.02)}
+.faq-q.open{color:var(--gold2)}
+.faq-arrow{width:20px;height:20px;border-radius:50%;background:rgba(201,168,76,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .25s}
+.faq-q.open .faq-arrow{transform:rotate(180deg)}
+.faq-arrow svg{width:10px;height:10px;stroke:var(--gold);fill:none;stroke-width:2.5;stroke-linecap:round}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:14px;color:var(--muted);line-height:1.8}
+.faq-a-inner{padding:0 24px 22px}
+/* FOOTER */
+footer{background:#070a10;border-top:1px solid var(--border);padding:40px;text-align:center;position:relative;z-index:1}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold2);margin-bottom:8px}
+.footer-sub{font-size:12px;color:var(--muted);margin-bottom:20px}
+.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.footer-link{font-size:12px;color:var(--muted);text-decoration:none;transition:color .2s}
+.footer-link:hover{color:var(--gold2)}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.2);margin-top:20px}
+/* FLOATING CTA */
+.floating-cta{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy);border:none;font-family:'Outfit',sans-serif;font-size:13px;font-weight:700;padding:14px 32px;cursor:pointer;border-radius:40px;box-shadow:0 8px 32px rgba(201,168,76,.4);z-index:50;letter-spacing:.5px;display:none;transition:opacity .3s}
+@media(max-width:600px){.floating-cta{display:block}}
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">&#9878; <span>LexBridge</span> <a href="https://www.linkedin.com/in/dileep-srivastava-24046b402"><span style="color:var(--gold2)">By Dileep Kumar Srivastava</span></a></div>
+  <button class="nav-cta" onclick="scrollToForm()">Register Free &rarr;</button>
+</nav>
+
+<!-- HERO EMBLEM -->
+<div class="hero-emblem" aria-hidden="true">
+  <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" stroke="white" stroke-width="1"/>
+    <circle cx="100" cy="100" r="75" stroke="white" stroke-width="0.5" stroke-dasharray="4 4"/>
+    <line x1="100" y1="30" x2="100" y2="170" stroke="white" stroke-width="1.5"/>
+    <line x1="40" y1="80" x2="160" y2="80" stroke="white" stroke-width="1.5"/>
+    <circle cx="60" cy="100" r="20" stroke="white" stroke-width="1"/>
+    <circle cx="140" cy="100" r="20" stroke="white" stroke-width="1"/>
+    <path d="M85 80 L100 30 L115 80" stroke="white" stroke-width="1"/>
+  </svg>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">&#128308; Live Webinar &mdash; Register Now</div>
+      <h1 class="hero-headline">The Career You Want<br><em>Starts with the</em><br>Right Guidance</h1>
+      <p class="hero-sub">A free, live masterclass designed by a <strong style="color:var(--white)">retired Additional Director of Prosecution, Government of Uttar Pradesh</strong> &mdash; with 30+ years of frontline legal expertise.</p>
+      <div class="exam-tags">
+        <span class="exam-tag">APO</span>
+        <span class="exam-tag">PCS-J / Judiciary</span>
+        <span class="exam-tag">CLAT PG</span>
+        <span class="exam-tag">Law Officer</span>
+        <span class="exam-tag">AIBE</span>
+        <span class="exam-tag">Semester Exams</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#register" class="btn-primary" onclick="scrollToForm();return false;">Reserve My Free Seat &rarr;</a>
+        <a href="#curriculum" class="btn-ghost">See What You&apos;ll Learn</a>
+      </div>
+    </div>
+    <div class="webinar-card" id="hero-wc">
+      <div class="wc-label">&#9889; Upcoming Webinar</div>
+      <div class="wc-title">Law Exam Strategy Masterclass</div>
+      <div class="wc-sub">Live on Google Meet &middot; Hindi + English</div>
+      <div class="wc-details">
+        <div class="wc-detail">
+          <div class="wc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <div class="wc-detail-text"><strong>Date &amp; Time</strong><span>Saturday, 30th May 2026 &middot; 07:00 PM IST</span></div>
+        </div>
+        <div class="wc-detail">
+          <div class="wc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="wc-detail-text"><strong>Duration</strong><span>60 Minutes (with Q&amp;A)</span></div>
+        </div>
+        <div class="wc-detail">
+          <div class="wc-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="wc-detail-text"><strong>Platform</strong><span>Google Meet</span></div>
+        </div>
+      </div>
+      <div class="wc-free-badge">&#10003; Absolutely Free &mdash; No Charges</div>
+      <button class="wc-register-btn" onclick="scrollToForm()">Register for Free Webinar &rarr;</button>
+      <div class="wc-spots">Only <span id="spots-count">47</span> spots remaining</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-num">30+</div><div class="stat-label">Years of Legal Service</div></div>
+    <div class="stat"><div class="stat-num">6</div><div class="stat-label">Exam Categories Covered</div></div>
+    <div class="stat"><div class="stat-num">2 hrs</div><div class="stat-label">Power-packed Session</div></div>
+    <div class="stat"><div class="stat-num">Free</div><div class="stat-label">Zero Cost to Attend</div></div>
+  </div>
+</div>
+
+<!-- MENTOR -->
+<section id="mentor">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Your Mentor</div>
+    <h2 class="section-title">Guided by <em>Decades</em> of<br>Real Legal Experience</h2>
+  </div>
+  <div class="mentor-grid">
+    <div class="mentor-photo-wrap reveal">
+      <div class="mentor-photo-placeholder">
+        <!-- <div class="mentor-avatar-icon"><svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+        <span class="mentor-photo-label">Upload mentor photo here</span> -->
+        <img src="DileepKumarSrivastava.jpeg" alt="" style="width: 24em;">
+        <div class="mentor-badge-overlay"><strong style="color: #0e0a00;">Addl. Director of Prosecution (Retd.)</strong><span style="color: #0751cd;">Government of Uttar Pradesh</span></div>
+      </div>
+    </div>
+    <div class="mentor-content reveal">
+      <div class="mentor-name">Dileep Kumar Srivastava</div>
+      <a href="https://www.linkedin.com/in/dileep-srivastava-24046b402"><img src="linkedin.png" alt="" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="mentor-title">Retired Additional Director of Prosecution &middot; UP Government</div>
+      <p class="mentor-bio">With over three decades of distinguished service in the Uttar Pradesh Prosecution Department, our mentor has handled thousands of complex criminal cases, supervised prosecution teams across districts, and trained junior officers throughout his career. His insider knowledge of exactly how APO and Law Officer selection works is unmatched by any coaching institution.</p>
+      <div class="credentials">
+        <div class="credential"><div class="credential-dot"></div>Retired as Additional Director of Prosecution, UP Government</div>
+        <div class="credential"><div class="credential-dot"></div>30+ years handling criminal prosecution in UP courts</div>
+        <div class="credential"><div class="credential-dot"></div>Expert in IPC, CrPC, Evidence Act, and Constitutional Law</div>
+        <div class="credential"><div class="credential-dot"></div>Mentored prosecutors and law officers across multiple batches</div>
+        <div class="credential"><div class="credential-dot"></div>Deep knowledge of APO exam pattern and interview process</div>
+        <div class="credential"><div class="credential-dot"></div>Conducted legal training workshops for UP police &amp; judiciary</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section id="curriculum">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Webinar Agenda</div>
+    <h2 class="section-title">What You&apos;ll <em>Learn</em> in 60 Minutes</h2>
+  </div>
+  <div class="curriculum-grid">
+    <div class="curr-card reveal"><div class="curr-num">01</div><div class="curr-title">Exam Landscape &amp; Selection Process</div><div class="curr-desc">Understand the complete selection funnel for APO, UP Judiciary, CLAT PG, and Law Officer &mdash; eligibility, vacancies, cut-offs, and the hidden selection criteria most students miss.</div></div>
+    <div class="curr-card reveal"><div class="curr-num">02</div><div class="curr-title">High-Yield Subject Strategy</div><div class="curr-desc">Which bare acts to master first, how to approach CrPC, Evidence Act, and Constitutional Law for maximum marks &mdash; prioritisation frameworks from someone who wrote and evaluated these exams.</div></div>
+    <div class="curr-card reveal"><div class="curr-num">03</div><div class="curr-title">Answer Writing &amp; Legal Reasoning</div><div class="curr-desc">How to structure answers for descriptive papers, apply legal principles to problem questions, and avoid the most common mistakes that cost candidates 20&ndash;30 marks.</div></div>
+    <div class="curr-card reveal"><div class="curr-num">04</div><div class="curr-title">Interview &amp; Viva Preparation</div><div class="curr-desc">What interview panels actually look for in UP Judiciary and APO vivas, how to present yourself as a credible legal professional, and common questions with model answers.</div></div>
+    <div class="curr-card reveal"><div class="curr-num">05</div><div class="curr-title">12-Month Study Roadmap</div><div class="curr-desc">A practical, week-by-week preparation plan that works even if you&apos;re currently employed, with recommended resources, revision schedules, and mock test strategy.</div></div>
+    <div class="curr-card reveal"><div class="curr-num">06</div><div class="curr-title">Live Q&amp;A with the Mentor</div><div class="curr-desc">Direct answers to your specific doubts from a retired Addl. Director of Prosecution &mdash; ask anything about preparation, career paths, or the legal ecosystem in UP.</div></div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section id="audience">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Who Should Attend</div>
+    <h2 class="section-title">This Webinar is <em>For You</em> If&hellip;</h2>
+  </div>
+  <div class="audience-grid">
+    <div class="audience-card reveal"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="audience-text"><strong>Fresh LLB / BA LLB Graduates</strong><p>Just finished your law degree and unsure where to start? Learn the exact roadmap to crack APO or UP Judiciary within 12 months.</p></div></div>
+    <div class="audience-card reveal"><div class="audience-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="audience-text"><strong>Repeaters &amp; Multiple Attempt Candidates</strong><p>Attempted earlier exams but didn&apos;t clear? Understand exactly what&apos;s going wrong and fix it with targeted guidance.</p></div></div>
+    <div class="audience-card reveal"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><div class="audience-text"><strong>Working Legal Professionals</strong><p>Practicing as an advocate or working in a legal role and want to crack Law Officer or Judiciary exams alongside your career.</p></div></div>
+    <div class="audience-card reveal"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="audience-text"><strong>Pre-Law / Law Students</strong><p>Learn how to prepare in parallel with your College with maximum efficiency.</p></div></div>
+  </div>
+</section>
+
+<!-- EXAMS -->
+<section id="exams">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Exams Covered</div>
+    <h2 class="section-title">One Webinar. <em>Every</em> Major Exam.</h2>
+  </div>
+  <div class="exams-grid">
+    <div class="exam-card reveal"><div class="exam-card-tag">APO</div><div class="exam-card-name">Asst. Prosecution Officer</div><div class="exam-card-body">Most sought-after government legal role. Direct government service with job security and clear promotions.</div></div>
+    <div class="exam-card reveal"><div class="exam-card-tag">PCS-J</div><div class="exam-card-name">Judiciary</div><div class="exam-card-body">The most prestigious state judicial exam. Combines prelims, mains, and interview &mdash; requires expert strategy.</div></div>
+    <div class="exam-card reveal"><div class="exam-card-tag">CLAT PG</div><div class="exam-card-name">LLM at National Law Universities</div><div class="exam-card-body">Gateway to NLU LLMs and judicial service preparation. High-scoring potential with the right approach.</div></div>
+    <div class="exam-card reveal"><div class="exam-card-tag">Law Officer</div><div class="exam-card-name">PSU &amp; Central Govt. Law Officer</div><div class="exam-card-body">RBI, SBI, PSU Law Officers &mdash; high-paying corporate government roles with legal expertise.</div></div>
+    <div class="exam-card reveal"><div class="exam-card-tag">AIBE</div><div class="exam-card-name">All India Bar Examination</div><div class="exam-card-body">Certificate of Practice required for all advocates in India. Structured preparation makes it easy.</div></div>
+    <div class="exam-card reveal"><div class="exam-card-tag">College</div><div class="exam-card-name">Semester Exams</div><div class="exam-card-body">Covering all your College subjects.</div></div>
+  </div>
+</section>
+
+<!-- FACULTY -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <h2 class="section-title">Faculty <em>Members</em></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <img src="RanuSharma.jpg" alt="Ranu Sharma">
+      <a href="https://www.instagram.com/lawwithranu?igsh=Y3JzazRmanFzaWE1"><img src="instagram.png" alt="Instagram" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="testi-name">Advocate Ranu Sharma (Core Faculty)</div>
+      <div class="testi-role">B.Com LL.B. and LL.M. in Criminology</div>
+    </div>
+    <div class="testi-card reveal">
+      <img src="Kartikey.jpg" alt="Kartikeya Mishra">
+      <a href="https://www.linkedin.com/in/kartikey-mishra-64a2571a6"><img src="linkedin.png" alt="LinkedIn" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="testi-name">Advocate Kartikeya Mishra (Core Faculty)</div>
+      <div class="testi-role">BA LLB (Hons) and LLM (IP) from IIT KGP</div>
+    </div>
+    <div class="testi-card reveal">
+      <img src="NitishKumar.jpg" alt="Nitish Kumar">
+      <a href="https://www.linkedin.com/in/nitish-kumar-8937b0185"><img src="linkedin.png" alt="LinkedIn" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="testi-name">Advocate Nitish Kumar</div>
+      <div class="testi-role">BA LLB (Hons) from University of Allahabad and LLM (IP) from IIT KGP.</div>
+    </div>
+    <div class="testi-card reveal">
+      <img src="Shivansh.png" alt="Shivansh Malviya">
+      <a href="https://www.linkedin.com/in/shivansh-malviya-47a98b1a7"><img src="linkedin.png" alt="LinkedIn" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="testi-name">Advocate Shivansh Malviya</div>
+      <div class="testi-role">BA LLB (Hons) from IP University and LLM (Criminal Law) from IIT KGP</div>
+    </div>
+    <div class="testi-card reveal">
+      <img src="AditiMishra.jpg" alt="Aditi Mishra">
+      <a href="http://www.linkedin.com/in/aditi-mishra-195a3218b"><img src="linkedin.png" alt="LinkedIn" style="width:1.5em;height:auto;border-radius:0;border:none;"></a>
+      <div class="testi-name">Advocate Aditi Mishra</div>
+      <div class="testi-role"> IIT KGP LLM and Phd IIT KGP</div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register">
+  <div class="register-inner">
+    <div class="register-header reveal">
+      <div class="section-eyebrow">Reserve Your Seat</div>
+      <h2 class="section-title" style="margin-bottom:12px;">Register for the <em>Free</em> Webinar</h2>
+      <p style="color:var(--muted);font-size:15px;max-width:500px;margin:0 auto 16px;">Fill in the form below. You&apos;ll receive the Google Meet link on your WhatsApp number 24 hours before the webinar.</p>
+      <div class="sub-count-badge">
+        <span style="width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block;animation:pulse 2s infinite;"></span>
+        <span>100% Free &middot; No Hidden Charges</span>
+      </div>
+    </div>
+
+    <!-- ===== GOOGLE FORM EMBED ===== -->
+    <div class="gform-wrap reveal">
+      <!-- Loading overlay (auto-removed after iframe loads) -->
+      <div class="gform-loading" id="gformLoading">
+        <div class="gform-loading-spinner"></div>
+        <div class="gform-loading-text">Loading registration form&hellip;</div>
+      </div>
+
+      <iframe
+        id="gformIframe"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSejV4SlSUtaKxrvK8hpjIeYYuYebN2kStvXiKyTedb3HLr5cw/viewform?usp=sharing&ouid=105669216449205417698"
+        title="LexBridge Free Webinar Registration"
+        allowfullscreen
+        loading="lazy"
+        onload="hideLoader()"
+      >Loading&hellip;</iframe>
+
+      <div class="gform-fallback">
+        Form not loading? &nbsp;<a href="https://docs.google.com/forms/d/e/1FAIpQLSeS2-yW9bHC_JuNuuYXBGP2VqKQ5wES3rODIfchjv-jCc0COw/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Open in a new tab &rarr;</a>
+      </div>
+    </div>
+    <!-- ===== END GOOGLE FORM ===== -->
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">FAQs</div>
+    <h2 class="section-title">Common <em>Questions</em></h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is this webinar really free?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">Yes, completely free. There is no registration fee, no hidden charge. We believe every law aspirant deserves access to quality guidance.</div></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">In which language will the webinar be conducted?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">Hindi and English (Hinglish), so all UP and North India aspirants can follow comfortably.</div></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">I am preparing for Judiciary, not APO. Is this still relevant?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">Absolutely. The webinar covers all major law exams including UP PCS-J / Judiciary, CLAT PG, Law Officer, and AIBE. The core syllabus and strategy overlap significantly.</div></div></div>
+    <!-- <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Will the recording be available if I miss it?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">A recording will be shared with all registered participants within 48 hours of the live session. However, we strongly encourage attending live so you can ask questions directly.</div></div></div> -->
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Will coaching batches be announced after this webinar?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">Yes. Registered participants will be the first to receive information about upcoming coaching batches &mdash; online and offline &mdash; along with early-bird pricing.</div></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">I am from outside UP. Can I attend?<div class="faq-arrow"><svg viewBox="0 0 12 8"><polyline points="1 1 6 7 11 1"/></svg></div></button><div class="faq-a"><div class="faq-a-inner">Absolutely. While the mentor&apos;s deepest expertise is in UP exams, the content on bare acts, answer writing, legal reasoning, and CLAT PG is fully applicable to aspirants across India.</div></div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">&#9878; LexBridge</div>
+  <div class="footer-sub">Guided by Retd. Addl. Director of Prosecution, Govt. of Uttar Pradesh</div>
+  <div class="footer-links">
+    <a class="footer-link" href="#hero">Home</a>
+    <a class="footer-link" href="#mentor">About Mentor</a>
+    <a class="footer-link" href="#curriculum">Agenda</a>
+    <a class="footer-link" href="#register">Register</a>
+    <a class="footer-link" href="#faq">FAQ</a>
+  </div>
+  <div class="footer-copy">&copy; 2025 LexBridge. All rights reserved.</div>
+</footer>
+
+<button class="floating-cta" onclick="scrollToForm()">Register Free &rarr;</button>
+
+<script>
+window.addEventListener('scroll',()=>{ document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60); });
+function scrollToForm(){ document.getElementById('register').scrollIntoView({behavior:'smooth'}); }
+function hideLoader(){
+  var l=document.getElementById('gformLoading');
+  if(l){ l.classList.add('hidden'); setTimeout(function(){if(l.parentNode)l.parentNode.removeChild(l);},500); }
+}
+// Fallback: hide loader after 8s (cross-origin iframes don't always fire onload)
+setTimeout(hideLoader,8000);
+var revEls=document.querySelectorAll('.reveal');
+var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:0.1});
+revEls.forEach(function(el){obs.observe(el);});
+function toggleFaq(btn){
+  var ans=btn.nextElementSibling;var isOpen=btn.classList.contains('open');
+  document.querySelectorAll('.faq-q.open').forEach(function(q){q.classList.remove('open');q.nextElementSibling.style.maxHeight=null;});
+  if(!isOpen){btn.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+}
+function animateCounter(el,target,duration){
+  var start=0;var step=target/(duration/16);
+  var timer=setInterval(function(){
+    start+=step;
+    if(start>=target){el.textContent=target+(el.dataset.suffix||'');clearInterval(timer);}
+    else el.textContent=Math.floor(start)+(el.dataset.suffix||'');
+  },16);
+}
+var statsObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.stat-num').forEach(function(el){
+        var raw=el.textContent;var num=parseInt(raw);
+        if(!isNaN(num)){el.dataset.suffix=raw.replace(num,'');animateCounter(el,num,1200);}
+      });
+      statsObs.unobserve(e.target);
+    }
+  });
+},{threshold:0.5});
+var sb=document.querySelector('.stats-bar');if(sb)statsObs.observe(sb);
+</script>
+</body>
+</html>
